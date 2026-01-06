@@ -1,0 +1,1 @@
+# Artificial intelligence is a fied of computer science dedicated to solving problems that we commonly associate with human intelligence EG: Image Creation, Imgae Recognition, Speech-to-Text and Learning.
